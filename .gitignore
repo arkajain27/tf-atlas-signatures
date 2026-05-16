@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data files (large)
+data/
+*.tar
+*.tar.gz
+*.h5ad
+
+# Results (large generated outputs)
+results/
+results/tf_atlas/processed/*.h5ad
+results/tf_atlas/processed/per_sample/*.h5ad
+results/tf_atlas/processed/per_sample_demuxed/*.h5ad
+results/tf_atlas/intermediate/
+results/tf_atlas/logs/
+results/tf_atlas/deg_per_tf/
+results/tf_atlas/enrichment_per_tf/
+
+# LaTeX build artifacts
+paper/*.pdf
+paper/arxiv_submission/
+paper/tf_atlas_analysis_arxiv.tar.gz
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Generated docs/reports
+docs/*.html
+source_materials/TF_ATLAS_PIPELINE_REPORT_*.md
+
+# Scanpy/matplotlib figure cache
+/figures/
+.cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/

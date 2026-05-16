@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated arXiv paper."
+title: "TF Atlas Signatures"
+type: software
+authors:
+  - family-names: Jain
+    given-names: Arka
+  - family-names: Sharma
+    given-names: Umesh
+repository-code: "https://github.com/arkajain27/tf-atlas-signatures"
+url: "https://arxiv.org/abs/2604.02511"
+date-released: "2026-04-02"
+preferred-citation:
+  type: article
+  title: "Re-analysis of the Human Transcription Factor Atlas Recovers TF-Specific Signatures from Pooled Single-Cell Screens with Missing Controls"
+  authors:
+    - family-names: Jain
+      given-names: Arka
+    - family-names: Sharma
+      given-names: Umesh
+  year: 2026
+  doi: "10.48550/arXiv.2604.02511"
+  url: "https://arxiv.org/abs/2604.02511"
